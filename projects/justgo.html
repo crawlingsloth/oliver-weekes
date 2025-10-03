@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="JustGo.com - Flight booking website redesign case study by Oliver Weekes">
+    <title>JustGo.com | Oliver Weekes</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+    <link rel="stylesheet" href="../css/styles.css">
+
+    <style>
+        .project-image-full {
+            width: 100%;
+            max-width: 100%;
+            height: auto;
+            margin: var(--space-xl) 0;
+            border-radius: var(--border-radius-lg);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .images-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: var(--space-lg);
+            margin: var(--space-xl) 0;
+        }
+
+        @media (min-width: 768px) {
+            .images-grid.two-col {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .takeaways-box {
+            background: var(--color-bg-tertiary);
+            padding: var(--space-xl);
+            border-radius: var(--border-radius-lg);
+            border-left: 4px solid var(--color-primary);
+            margin: var(--space-xl) 0;
+        }
+
+        .takeaways-box ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .takeaways-box li {
+            padding: var(--space-xs) 0;
+            padding-left: var(--space-lg);
+            position: relative;
+        }
+
+        .takeaways-box li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--color-primary);
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <nav class="nav" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-logo" aria-label="Oliver Weekes - Home">
+                <span class="logo-text">Oliver Weekes</span>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu" role="menubar">
+                <li role="none"><a href="../index.html" class="nav-link" role="menuitem">Home</a></li>
+                <li class="nav-dropdown" role="none">
+                    <button class="nav-link dropdown-trigger active" aria-haspopup="true" aria-expanded="false" role="menuitem">
+                        Projects
+                        <svg class="dropdown-icon" width="12" height="8" viewBox="0 0 12 8" fill="none" aria-hidden="true">
+                            <path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </button>
+                    <ul class="dropdown-menu" role="menu">
+                        <li role="none"><a href="justgo.html" class="dropdown-item" role="menuitem" aria-current="page">JustGo.com</a></li>
+                        <li role="none"><a href="production-status.html" class="dropdown-item" role="menuitem">Production Status</a></li>
+                        <li role="none"><a href="catch.html" class="dropdown-item" role="menuitem">Catch</a></li>
+                        <li role="none"><a href="periscope-horizons.html" class="dropdown-item" role="menuitem">Periscope Horizons</a></li>
+                    </ul>
+                </li>
+                <li role="none"><a href="../about.html" class="nav-link" role="menuitem">About</a></li>
+                <li role="none"><a href="../contact.html" class="nav-link" role="menuitem">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-header" id="main-content">
+        <div class="container">
+            <div class="page-header-content" data-aos="fade-up">
+                <div class="project-tags" style="justify-content: center; margin-bottom: 1rem;">
+                    <span class="tag">UX Research</span>
+                    <span class="tag">UI Design</span>
+                    <span class="tag">E-commerce</span>
+                </div>
+                <h1 class="page-title">JustGo.com</h1>
+                <p class="page-subtitle">Flight booking website redesign focusing on simplified user flows and improved conversion</p>
+            </div>
+        </div>
+    </header>
+
+    <section class="about-content">
+        <div class="container">
+            <!-- Hero Image -->
+            <div data-aos="fade-up">
+                <img src="../assets/images/justgo-homepage.png" alt="JustGo Homepage Design" class="project-image-full" loading="eager">
+            </div>
+
+            <!-- Project Overview -->
+            <div class="about-story" data-aos="fade-up">
+                <div class="story-text">
+                    <h2 class="section-title">Project Overview</h2>
+                    <p class="large-text">
+                        The aim of this project was to design a new flight booking website as the final project for my professional diploma in UX design. I was responsible for every stage of the UX design process, from research to final design.
+                    </p>
+                    <p>
+                        My goal was to create a product with exceptional functional and experiential design, while maintaining a simple and visually pleasing aesthetic.
+                    </p>
+                    <p>
+                        Through research conducted in the initial phase, it became clear that <strong>hidden costs, particularly those related to baggage, were a significant source of frustration</strong> for most flight booking website users. Addressing this issue became a key focus of the project.
+                    </p>
+                    <p>
+                        User testing conducted at the end of the project demonstrated that this goal was achieved, resulting in a functional, user-friendly, and aesthetically pleasing experience.
+                    </p>
+                    <div style="margin-top: var(--space-xl);">
+                        <a href="https://www.figma.com/proto/..." class="btn btn-primary" target="_blank" rel="noopener">
+                            Launch The Prototype →
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Research Section -->
+            <div class="philosophy-section" data-aos="fade-up" style="background: var(--color-bg-secondary); padding: var(--space-3xl) 0; margin: var(--space-3xl) calc(-1 * var(--space-md));">
+                <div class="container">
+                    <h2 class="section-title text-center">RESEARCH</h2>
+
+                    <h3 class="section-title" style="font-size: var(--font-size-2xl); margin-top: var(--space-xl);">Online Survey</h3>
+                    <p>
+                        The first piece of research I conducted was creating and distributing an online survey. I ensured it included a mix of quantitative and qualitative questions, focusing on the three golden questions:
+                    </p>
+                    <ul style="list-style: none; padding-left: 0; margin: var(--space-md) 0;">
+                        <li style="padding: var(--space-xs) 0;">• Why did you visit the website?</li>
+                        <li style="padding: var(--space-xs) 0;">• Were you able to complete your task?</li>
+                        <li style="padding: var(--space-xs) 0;">• What would you change about the website?</li>
+                    </ul>
+                    <p>
+                        I received 11 responses to my survey, which comprised a total of 16 questions. Based on the feedback, a few initial pain points began to emerge, which became key areas of focus as I progressed with the design. The most notable issues were:
+                    </p>
+                    <ul style="list-style: none; padding-left: 0;">
+                        <li style="padding: var(--space-xs) 0;">• Hidden fees, particularly relating to baggage</li>
+                        <li style="padding: var(--space-xs) 0;">• The pushing of unwanted extras, such as insurance</li>
+                    </ul>
+
+                    <div class="images-grid two-col" style="margin-top: var(--space-xl);">
+                        <img src="../assets/images/survey-important-factors.jpg" alt="Survey results - Important factors" class="project-image-full">
+                        <img src="../assets/images/survey-booking-frequency.jpeg" alt="Survey results - Booking frequency" class="project-image-full">
+                    </div>
+                    <img src="../assets/images/survey-changes.png" alt="Survey results - Desired changes" class="project-image-full">
+
+                    <h3 class="section-title" style="font-size: var(--font-size-2xl); margin-top: var(--space-3xl);">Usability Testing</h3>
+                    <p>
+                        Usability testing was conducted on several established flight booking websites. I recruited one user to perform my own usability test, focusing on websites commonly used in Singapore. Additionally, I reviewed two pre-recorded tests provided by the UX Design Institute, from which I took notes and derived my own insights.
+                    </p>
+                    <p>
+                        Issues identified across all platforms included the following:
+                    </p>
+                    <ul style="list-style: none; padding-left: 0;">
+                        <li style="padding: var(--space-xs) 0;">• Make key action buttons, such as "Search Flights", more prominent</li>
+                        <li style="padding: var(--space-xs) 0;">• Streamline fare selection by providing clear, concise explanations and reducing redundant prompts</li>
+                        <li style="padding: var(--space-xs) 0;">• Reformat flight timing details to avoid confusion between departure and arrival times</li>
+                        <li style="padding: var(--space-xs) 0;">• Remove unavailable options from the interface to minimise distractions</li>
+                        <li style="padding: var(--space-xs) 0;">• Simplify baggage policies by offering clear descriptions of what is included in each fare tier</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Define Section -->
+            <div data-aos="fade-up" style="margin-top: var(--space-3xl);">
+                <h2 class="section-title text-center">DEFINE</h2>
+
+                <h3 class="section-title" style="font-size: var(--font-size-2xl); margin-top: var(--space-xl);">Affinity Diagram</h3>
+                <p>
+                    As part of the define stage of this UX design project, I used an affinity diagram to organise and make sense of the data gathered during the research phase. I synthesised my findings by writing key insights, user quotes, and observations on post-it notes in Miro. Heuristic evaluations of the different websites were also included at this stage.
+                </p>
+                <p>
+                    These notes were then grouped into themes and patterns, which helped uncover underlying trends and user needs. The grouping highlighted points at each stage that facilitated flow as well as pain points. This method was instrumental in identifying actionable insights and establishing a strong foundation for ideation and problem-solving.
+                </p>
+
+                <div class="images-grid two-col">
+                    <img src="../assets/images/affinity-unsorted.png" alt="Affinity diagram - Unsorted" class="project-image-full">
+                    <img src="../assets/images/affinity-sorted.png" alt="Affinity diagram - Sorted" class="project-image-full">
+                </div>
+
+                <h3 class="section-title" style="font-size: var(--font-size-2xl); margin-top: var(--space-3xl);">Customer Journey</h3>
+                <p>
+                    I created a customer journey map in Miro to visualise the user experience as they interact with a product. This map was an amalgamation of all the research I had conducted and was not focused on one specific website. It highlighted several user problems and opportunities, particularly during the flight selection stages of the customer journey. As a result, these stages received special attention during the design process.
+                </p>
+                <img src="../assets/images/customer-journey.png" alt="Customer Journey Map" class="project-image-full">
+
+                <div class="takeaways-box">
+                    <h3 class="section-title" style="font-size: var(--font-size-xl);">Research Take Aways and Definition of Key Issues</h3>
+                    <ul>
+                        <li>All costs should be shown upfront</li>
+                        <li>Baggage and fare options are often poorly explained</li>
+                        <li>Users are most concerned about flight dates and times</li>
+                        <li>There is an established mental model</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Design Section -->
+            <div class="philosophy-section" data-aos="fade-up" style="background: var(--color-bg-secondary); padding: var(--space-3xl) 0; margin: var(--space-3xl) calc(-1 * var(--space-md));">
+                <div class="container">
+                    <h2 class="section-title text-center">DESIGN</h2>
+
+                    <h3 class="section-title" style="font-size: var(--font-size-2xl); margin-top: var(--space-xl);">Flow Diagram</h3>
+                    <p>
+                        The first step in the design process was to create a flow diagram for an "idealised flow" through an "ideal product." This helped me understand where the screens I would create fit within the structure and allowed me to account for the product's various states.
+                    </p>
+                    <p>
+                        The flow diagram adhered to the established mental model for flight booking websites:
+                    </p>
+                    <ul style="list-style: none; padding-left: 0;">
+                        <li style="padding: var(--space-xs) 0;">• Landing page with a search field</li>
+                        <li style="padding: var(--space-xs) 0;">• Outbound flight results/selection</li>
+                        <li style="padding: var(--space-xs) 0;">• Return flight results/selection</li>
+                        <li style="padding: var(--space-xs) 0;">• Flight confirmation</li>
+                        <li style="padding: var(--space-xs) 0;">• Passenger details</li>
+                        <li style="padding: var(--space-xs) 0;">• Payment</li>
+                    </ul>
+                    <img src="../assets/images/flow-diagram.png" alt="Flow Diagram" class="project-image-full" style="margin-top: var(--space-lg);">
+
+                    <h3 class="section-title" style="font-size: var(--font-size-2xl); margin-top: var(--space-3xl);">Sketches</h3>
+                    <p>
+                        I began the design process with sketches to accelerate decision-making through visualisation without wasting time. My sketches were informed by initial user interviews, research findings, and the heuristic evaluation. A key takeaway from this process was the importance of displaying all costs upfront, with baggage being the most common hidden cost.
+                    </p>
+                    <p>
+                        One of the primary goals of the sketches was to ensure all costs were transparent from the beginning. To address this, I decided to include a baggage selection option in the search field - something rarely found on other websites.
+                    </p>
+                    <img src="../assets/images/sketches.png" alt="Sketches" class="project-image-full" style="margin-top: var(--space-lg);">
+
+                    <h3 class="section-title" style="font-size: var(--font-size-2xl); margin-top: var(--space-3xl);">Initial Prototype</h3>
+                    <p>
+                        With a clear vision of how I wanted my website to look, it was time to build a prototype in Figma. I translated my sketches into a medium-fidelity prototype, allowing a test user to book a flight, including baggage options, from Singapore to Bangkok for the dates 25/10/2024 to 04/11/2024.
+                    </p>
+                    <p>
+                        I opted for a light, minimalist visual style that was both visually pleasing and free of distractions. While I didn't strictly adhere to any specific visual guidelines, I drew inspiration from the iOS style guide.
+                    </p>
+                    <div class="images-grid">
+                        <img src="../assets/images/prototype-homepage.png" alt="JustGo Initial Prototype - Homepage" class="project-image-full">
+                        <!-- Additional prototype images unavailable from source -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Validate & Iterate -->
+            <div data-aos="fade-up" style="margin-top: var(--space-3xl);">
+                <h2 class="section-title text-center">VALIDATE</h2>
+                <p style="text-align: center; max-width: 700px; margin: var(--space-md) auto;">
+                    With the medium-fidelity prototype built in Figma, it was time to validate my design through usability testing, as part of the iterative UX design process. I recruited a participant and conducted a usability test based on the flow the prototype allowed for.
+                </p>
+            </div>
+
+            <div class="philosophy-section" data-aos="fade-up" style="background: var(--color-bg-secondary); padding: var(--space-3xl) 0; margin: var(--space-3xl) calc(-1 * var(--space-md));">
+                <div class="container">
+                    <h2 class="section-title text-center">ITERATED DESIGN</h2>
+                    <p style="max-width: 900px; margin: var(--space-md) auto;">
+                        The final design built upon the previous iteration and incorporated the findings from the usability test conducted during the validation phase. Text and visuals were made smaller to improve scan-ability and facilitate comparison of search results, while also reducing the overwhelming feeling caused by large visuals. Additionally, the results filters are no longer hidden, allowing users to see which filters have been applied while comparing the results.
+                    </p>
+                    <!-- Final prototype images unavailable from source -->
+                    <div style="text-align: center; margin-top: var(--space-xl);">
+                        <a href="https://www.figma.com/proto/..." class="btn btn-primary" target="_blank" rel="noopener">
+                            Launch The Prototype →
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Build Section -->
+            <div data-aos="fade-up" style="margin-top: var(--space-3xl);">
+                <h2 class="section-title text-center">BUILD</h2>
+
+                <h3 class="section-title" style="font-size: var(--font-size-2xl); margin-top: var(--space-xl); text-align: center;">Annotations and Handover</h3>
+                <p style="max-width: 900px; margin: var(--space-md) auto;">
+                    Now that I was satisfied with the design and had validated it, it was time to hand it over to the developers for implementation. This involved annotating my designs to minimise the need for interpretation. The annotations included:
+                </p>
+                <ul style="list-style: none; padding-left: 0; max-width: 700px; margin: var(--space-lg) auto;">
+                    <li style="padding: var(--space-xs) 0;">• The rules and functions of each interaction</li>
+                    <li style="padding: var(--space-xs) 0;">• The behaviour of elements upon interaction</li>
+                    <li style="padding: var(--space-xs) 0;">• The feedback provided in case of errors</li>
+                </ul>
+                <!-- Annotation images unavailable from source -->
+            </div>
+
+            <!-- Navigation -->
+            <div class="cta-buttons" style="margin-top: var(--space-3xl);">
+                <a href="../index.html#projects" class="btn btn-secondary">← Back to Projects</a>
+                <a href="production-status.html" class="btn btn-secondary">Next Project →</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <p class="footer-text">&copy; 2025 Oliver Weekes. All rights reserved.</p>
+                </div>
+                <div class="footer-right">
+                    <a href="mailto:oliverweekes@hotmail.co.uk" class="footer-link">oliverweekes@hotmail.co.uk</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" aria-label="Back to top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 19V5M12 5L5 12M12 5L19 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+    </button>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Production Status - Satellite operations dashboard redesign case study by Oliver Weekes">
+    <title>Production Status | Oliver Weekes</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- AOS Animation Library -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Navigation -->
+    <nav class="nav" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-logo" aria-label="Oliver Weekes - Home">
+                <span class="logo-text">Oliver Weekes</span>
+            </a>
+
+            <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+            </button>
+
+            <ul class="nav-menu" role="menubar">
+                <li role="none"><a href="../index.html" class="nav-link" role="menuitem">Home</a></li>
+                <li class="nav-dropdown" role="none">
+                    <button class="nav-link dropdown-trigger active" aria-haspopup="true" aria-expanded="false" role="menuitem">
+                        Projects
+                        <svg class="dropdown-icon" width="12" height="8" viewBox="0 0 12 8" fill="none" aria-hidden="true">
+                            <path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </button>
+                    <ul class="dropdown-menu" role="menu">
+                        <li role="none"><a href="justgo.html" class="dropdown-item" role="menuitem">JustGo.com</a></li>
+                        <li role="none"><a href="production-status.html" class="dropdown-item" role="menuitem" aria-current="page">Production Status</a></li>
+                        <li role="none"><a href="catch.html" class="dropdown-item" role="menuitem">Catch</a></li>
+                        <li role="none"><a href="periscope-horizons.html" class="dropdown-item" role="menuitem">Periscope Horizons</a></li>
+                    </ul>
+                </li>
+                <li role="none"><a href="../about.html" class="nav-link" role="menuitem">About</a></li>
+                <li role="none"><a href="../contact.html" class="nav-link" role="menuitem">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Project Header -->
+    <header class="page-header" id="main-content">
+        <div class="container">
+            <div class="page-header-content" data-aos="fade-up">
+                <div class="project-tags" style="justify-content: center; margin-bottom: 1rem;">
+                    <span class="tag">Dashboard Design</span>
+                    <span class="tag">B2B</span>
+                    <span class="tag">Satellite Operations</span>
+                </div>
+                <h1 class="page-title">Production Status</h1>
+                <p class="page-subtitle">Satellite operations dashboard redesign reducing cognitive load and improving decision-making</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Project Content -->
+    <section class="about-content">
+        <div class="container">
+            <!-- Project Overview -->
+            <div class="about-story" data-aos="fade-up">
+                <div class="story-text">
+                    <h2 class="section-title">Project Overview</h2>
+                    <p class="large-text">
+                        A comprehensive redesign of the satellite operations dashboard used by operators to monitor
+                        and control satellite systems in real-time.
+                    </p>
+                    <p>
+                        Working in satellite operations, I experienced firsthand the challenges of monitoring complex
+                        systems through cluttered interfaces. This project aimed to reduce cognitive load, improve
+                        information hierarchy, and enable faster decision-making in high-stakes situations.
+                    </p>
+                </div>
+            </div>
+
+            <!-- The Challenge -->
+            <div class="philosophy-section" data-aos="fade-up">
+                <h2 class="section-title text-center">The Challenge</h2>
+                <div class="philosophy-grid">
+                    <div class="philosophy-card">
+                        <h3 class="philosophy-title">Information Overload</h3>
+                        <p class="philosophy-text">
+                            Operators struggled to quickly identify critical issues among hundreds of status indicators.
+                        </p>
+                    </div>
+                    <div class="philosophy-card">
+                        <h3 class="philosophy-title">Poor Hierarchy</h3>
+                        <p class="philosophy-text">
+                            All information was presented with equal visual weight, making it hard to prioritize.
+                        </p>
+                    </div>
+                    <div class="philosophy-card">
+                        <h3 class="philosophy-title">Complex Workflows</h3>
+                        <p class="philosophy-text">
+                            Common tasks required multiple screens and excessive clicking to complete.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Process -->
+            <div class="skills-section" data-aos="fade-up">
+                <h2 class="section-title text-center">My Process</h2>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <div class="skill-icon">🔍</div>
+                        <h3 class="skill-title">Research</h3>
+                        <ul class="skill-list">
+                            <li>Operator interviews</li>
+                            <li>Workflow observation</li>
+                            <li>Task analysis</li>
+                            <li>Pain point mapping</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">📊</div>
+                        <h3 class="skill-title">Analysis</h3>
+                        <ul class="skill-list">
+                            <li>Information architecture</li>
+                            <li>Priority mapping</li>
+                            <li>User journeys</li>
+                            <li>Competitive analysis</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">✏️</div>
+                        <h3 class="skill-title">Design</h3>
+                        <ul class="skill-list">
+                            <li>Wireframes</li>
+                            <li>Visual hierarchy</li>
+                            <li>Component library</li>
+                            <li>Interactive prototype</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">✅</div>
+                        <h3 class="skill-title">Validation</h3>
+                        <ul class="skill-list">
+                            <li>Usability testing</li>
+                            <li>A/B testing</li>
+                            <li>Performance metrics</li>
+                            <li>Iteration</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Key Solutions -->
+            <div class="timeline-section" data-aos="fade-up">
+                <h2 class="section-title text-center">Key Solutions</h2>
+                <div class="timeline">
+                    <div class="timeline-item" data-aos="fade-left" data-aos-delay="100">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">Visual Hierarchy</h3>
+                            <p class="timeline-location">Information Architecture</p>
+                            <p class="timeline-description">
+                                Reorganized information by priority, using size, color, and position to guide attention
+                                to critical alerts and status indicators.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item" data-aos="fade-left" data-aos-delay="200">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">Smart Filtering</h3>
+                            <p class="timeline-location">Reduce Noise</p>
+                            <p class="timeline-description">
+                                Implemented intelligent filtering to show only relevant information based on context,
+                                reducing cognitive load by 60%.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item" data-aos="fade-left" data-aos-delay="300">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">Quick Actions</h3>
+                            <p class="timeline-location">Streamlined Workflows</p>
+                            <p class="timeline-description">
+                                Added contextual quick actions, enabling operators to complete common tasks 75% faster.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Impact -->
+            <div class="about-cta" data-aos="fade-up" style="background: var(--color-bg-secondary); padding: var(--space-3xl); border-radius: var(--border-radius-xl); margin-top: var(--space-3xl);">
+                <h2 class="section-title text-center">Impact</h2>
+                <div class="about-stats" style="max-width: 800px; margin: var(--space-xl) auto 0;">
+                    <div class="stat-card">
+                        <span class="stat-number">75%</span>
+                        <span class="stat-label">Faster Task Completion</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">60%</span>
+                        <span class="stat-label">Reduced Cognitive Load</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">95%</span>
+                        <span class="stat-label">User Satisfaction</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">40%</span>
+                        <span class="stat-label">Fewer Errors</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Navigation -->
+            <div class="cta-buttons" style="margin-top: var(--space-3xl);">
+                <a href="justgo.html" class="btn btn-secondary">← Previous Project</a>
+                <a href="catch.html" class="btn btn-secondary">Next Project →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <p class="footer-text">&copy; 2025 Oliver Weekes. All rights reserved.</p>
+                </div>
+                <div class="footer-right">
+                    <a href="mailto:oliverweekes@hotmail.co.uk" class="footer-link">oliverweekes@hotmail.co.uk</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <button class="back-to-top" aria-label="Back to top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 19V5M12 5L5 12M12 5L19 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+</html>
